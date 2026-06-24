@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Flappy Bird</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- ── MENU AWAL ── -->
+    <div id="screen-menu" class="screen active">
+      <div class="screen-inner">
+        <div class="logo-wrap">
+          <canvas id="logoCanvas" width="180" height="80"></canvas>
+          <p class="tagline">TAP · CLICK · SPACE</p>
+        </div>
+        <div class="medal-row">
+          <span class="medal bronze">🥉</span>
+          <span class="medal silver">🥈</span>
+          <span class="medal gold">🥇</span>
+        </div>
+        <button id="btn-start" class="btn btn-primary">▶ &nbsp;MULAI</button>
+        <p class="best-label">BEST &nbsp;<span id="menu-best">0</span></p>
+      </div>
+    </div>
+
+    <!-- ── GAME OVER ── -->
+    <div id="screen-gameover" class="screen">
+      <div class="screen-inner">
+        <h2 class="go-title">GAME OVER</h2>
+        <div class="score-board">
+          <div class="score-row">
+            <span class="sb-label">SKOR</span>
+            <span id="go-score" class="sb-val">0</span>
+          </div>
+          <div class="score-row">
+            <span class="sb-label">TERBAIK</span>
+            <span id="go-best"  class="sb-val gold-text">0</span>
+          </div>
+        </div>
+        <div id="difficulty-badge" class="diff-badge">MUDAH</div>
+        <button id="btn-restart" class="btn btn-primary">🔄 &nbsp;MAIN LAGI</button>
+        <button id="btn-menu"    class="btn btn-secondary">⬅ &nbsp;MENU</button>
+      </div>
+    </div>
+
+    <!-- ── HUD (saat bermain) ── -->
+    <div id="hud" class="hidden">
+      <span id="hud-score">0</span>
+      <span id="hud-diff" class="hud-diff">MUDAH</span>
+    </div>
+
+    <!-- ── PAUSE HINT ── -->
+    <div id="tap-hint" class="tap-hint hidden">TAP / SPACE untuk mulai</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
